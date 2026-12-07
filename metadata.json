@@ -1,0 +1,6 @@
+{
+  "name": "The Pavilion Cafe — Gujranwala Cantt",
+  "description": "Luxury dining, artisan coffee, gourmet burgers, biryani, shakes, online ordering, live tracking, and table reservations at CBG Sports Complex, Phase II Cantt, Gujranwala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

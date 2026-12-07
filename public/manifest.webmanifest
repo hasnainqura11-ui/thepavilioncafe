@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "The Pavilion Cafe",
+  "short_name": "Pavilion",
+  "description": "Luxury dining, artisan coffee, burgers, biryani & shakes at CBG Sports Complex, Phase II Cantt, Gujranwala.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EAD4B2",
+  "theme_color": "#8E481F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
